@@ -5,7 +5,7 @@ if atc_code in: ("M01A") then output;
 run;
 data drug. NSAID_jia;
 set drug. NSAID_jia;
-if dosage_form in: (外用")  then delete;
+if dosage_form in: ("外用")  then delete;
 run;
 /*steroid*/
 data drug. steroid_jia;
@@ -70,4 +70,5 @@ run;
 data drug. druglist_jia;
 set drug. NSAID_jia (keep= DRUG_NO ATC_CODE) drug. steroid_jia (keep= DRUG_NO ATC_CODE) drug. csDMARD_jia (keep= DRUG_NO ATC_CODE) drug. biologics_jia (keep= DRUG_NO ATC_CODE);
 run;
+
 
