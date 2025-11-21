@@ -5,7 +5,7 @@ if atc_code in: ("M01A") then output;
 run;
 data drug. NSAID_jia;
 set drug. NSAID_jia;
-if dosage_form in: ("¥~¥Î")  then delete;
+if dosage_form in: (å¤–ç”¨")  then delete;
 run;
 /*steroid*/
 data drug. steroid_jia;
@@ -39,7 +39,7 @@ if atc_code in: ("L04AD01") then output;
 run;
 data cyclosporine_po;
 set cyclosporine;
-if dosage_form in: ("ª`®g¾¯")  then delete;
+if dosage_form in: ("æ³¨å°„åŠ‘")  then delete;
 run; 
 
 data hydroxychloroquine;
@@ -53,7 +53,7 @@ if atc_code in: ("L04AX01") then output;
 run;
 data azathioprine_po;
 set azathioprine;
-if dosage_form in: ("ª`®g¾¯", "­á´¹ª`®g¾¯")  then delete;
+if dosage_form in: ("æ³¨å°„åŠ‘", "Â­å‡æ™¶æ³¨å°„åŠ‘")  then delete;
 run;
 
 data drug. csDMARD_jia;
@@ -70,3 +70,4 @@ run;
 data drug. druglist_jia;
 set drug. NSAID_jia (keep= DRUG_NO ATC_CODE) drug. steroid_jia (keep= DRUG_NO ATC_CODE) drug. csDMARD_jia (keep= DRUG_NO ATC_CODE) drug. biologics_jia (keep= DRUG_NO ATC_CODE);
 run;
+
