@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-07-16T04:16:10+00:00",
+  "_captured_run_id": "r_21e70fe9802148749cdede72d6350047",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote jia_opdto_bio (6 rows, 4 columns).",
+    "NOTE: Wrote jia_first_bio (4 rows, 4 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

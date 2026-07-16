@@ -1,0 +1,78 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA jia_inc_opd_com_bio_d
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote jia_inc_opd_com_bio_d (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA jia_inc_opd_com_time
+
+
+NOTE: Read 5 rows from jia_inc_opd_com_bio_d.
+NOTE: Wrote jia_inc_opd_com_time (5 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=jia_inc_opd_com_time
+
+NOTE: Read 5 rows from jia_inc_opd_com_time.
+NOTE: Wrote jia_inc_opd_com_time1 (5 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA jia_inc_all_com_time1
+
+
+NOTE: Read 5 rows from jia_inc_opd_com_time1.
+NOTE: Wrote jia_inc_all_com_time1 (5 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA jia_inc_all_com_time_etan
+
+
+NOTE: Read 5 rows from jia_inc_all_com_time1.
+NOTE: Wrote jia_inc_all_com_time_etan (2 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA jia_inc_all_com_time_ada
+
+
+NOTE: Read 5 rows from jia_inc_all_com_time1.
+NOTE: Wrote jia_inc_all_com_time_ada (1 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA jia_inc_all_com_time_tocil
+
+
+NOTE: Read 5 rows from jia_inc_all_com_time1.
+NOTE: Wrote jia_inc_all_com_time_tocil (1 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA jia_inc_all_com_time_abata
+
+
+NOTE: Read 5 rows from jia_inc_all_com_time1.
+NOTE: Wrote jia_inc_all_com_time_abata (1 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_com_time.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_com_time.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_com_time.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_com_time.spec.json
+NOTE: PROC FREQ statement used.
+

@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-07-16T04:15:01+00:00",
+  "_captured_run_id": "r_35e3c3c85b314ffca2592657ff0f171c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote enrol100_108_jia (10 rows, 3 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

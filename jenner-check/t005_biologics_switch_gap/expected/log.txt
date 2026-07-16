@@ -1,0 +1,91 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA jia_inc_bio
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote jia_inc_bio (7 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=jia_inc_bio
+
+NOTE: Read 7 rows from jia_inc_bio.
+NOTE: Wrote jia_inc_bio (7 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=jia_inc_bio
+
+NOTE: 4 duplicate observations were deleted.
+NOTE: Read 7 rows from jia_inc_bio.
+NOTE: Wrote jia_inc_bio_id (3 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA jia_inc_bio_lag
+
+
+NOTE: Read 7 rows from jia_inc_bio.
+NOTE: Wrote jia_inc_bio_lag (7 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA jia_inc_bio_lag
+
+
+NOTE: Read 7 rows from jia_inc_bio_lag.
+NOTE: Wrote jia_inc_bio_lag (7 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA jia_inc_bio_lag
+
+
+NOTE: Read 7 rows from jia_inc_bio_lag.
+NOTE: Wrote jia_inc_bio_lag (7 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA jia_inc_bio_lag
+
+
+NOTE: Read 7 rows from jia_inc_bio_lag.
+NOTE: Wrote jia_inc_bio_lag (7 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA jia_inc_bio_lag
+
+
+NOTE: Read 7 rows from jia_inc_bio_lag.
+NOTE: Wrote jia_inc_bio_lag (7 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA jia_inc_bio_lag_1
+
+
+NOTE: Read 7 rows from jia_inc_bio_lag.
+NOTE: Wrote jia_inc_bio_lag_1 (2 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=jia_inc_bio_lag_1
+
+NOTE: Read 2 rows from jia_inc_bio_lag_1.
+NOTE: Wrote jia_inc_bio_lag_2 (2 rows, 12 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA jia_inc_bio_lag_3
+
+
+NOTE: Read 2 rows from jia_inc_bio_lag_2.
+NOTE: Wrote jia_inc_bio_lag_3 (2 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_cat.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=jia_inc_bio_lag
+
+NOTE: PROC PRINT completed: 7 observations printed, 12 variables
+

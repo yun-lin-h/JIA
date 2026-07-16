@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-07-16T04:11:31+00:00",
+  "_captured_run_id": "r_7c7209108347419682e3af507f77ed88",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote NSAID_jia (2 rows, 3 columns).",
+    "NOTE: Wrote biologics_jia (4 rows, 3 columns).",
+    "NOTE: Wrote druglist_jia (13 rows, 2 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

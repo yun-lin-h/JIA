@@ -1,0 +1,176 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA pop_first100
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote pop_first100 (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pop_first101
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote pop_first101 (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pop_first102
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote pop_first102 (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pop_first103
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 1 rows from DATALINES.
+NOTE: Wrote pop_first103 (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pop_first104
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote pop_first104 (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pop_first105
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 1 rows from DATALINES.
+NOTE: Wrote pop_first105 (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pop_first106
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote pop_first106 (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pop_first107
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 1 rows from DATALINES.
+NOTE: Wrote pop_first107 (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA pop_first108
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote pop_first108 (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA temp_jia_pop_first100
+
+
+NOTE: Read 3 rows from pop_first100.
+NOTE: Wrote temp_jia_pop_first100 (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA temp_jia_pop_first101
+
+
+NOTE: Read 2 rows from pop_first101.
+NOTE: Wrote temp_jia_pop_first101 (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA temp_jia_pop_first102
+
+
+NOTE: Read 3 rows from pop_first102.
+NOTE: Wrote temp_jia_pop_first102 (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA temp_jia_pop_first103
+
+
+NOTE: Read 1 rows from pop_first103.
+NOTE: Wrote temp_jia_pop_first103 (0 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA temp_jia_pop_first104
+
+
+NOTE: Read 2 rows from pop_first104.
+NOTE: Wrote temp_jia_pop_first104 (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA temp_jia_pop_first105
+
+
+NOTE: Read 1 rows from pop_first105.
+NOTE: Wrote temp_jia_pop_first105 (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA temp_jia_pop_first106
+
+
+NOTE: Read 2 rows from pop_first106.
+NOTE: Wrote temp_jia_pop_first106 (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA temp_jia_pop_first107
+
+
+NOTE: Read 1 rows from pop_first107.
+NOTE: Wrote temp_jia_pop_first107 (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA temp_jia_pop_first108
+
+
+NOTE: Read 2 rows from pop_first108.
+NOTE: Wrote temp_jia_pop_first108 (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA enrol100_108_jia
+
+
+NOTE: Read 2 rows from temp_jia_pop_first100.
+NOTE: Read 3 rows from temp_jia_pop_first101.
+NOTE: Read 5 rows from temp_jia_pop_first102.
+NOTE: Read 5 rows from temp_jia_pop_first103.
+NOTE: Read 6 rows from temp_jia_pop_first104.
+NOTE: Read 7 rows from temp_jia_pop_first105.
+NOTE: Read 8 rows from temp_jia_pop_first106.
+NOTE: Read 9 rows from temp_jia_pop_first107.
+NOTE: Read 10 rows from temp_jia_pop_first108.
+NOTE: Wrote enrol100_108_jia (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_enrol_yr.spec.json
+NOTE: PROC FREQ statement used.
+

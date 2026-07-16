@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-07-16T04:17:07+00:00",
+  "_captured_run_id": "r_9b99796349a34df1b7f74b91d609953f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote jia_inc_bio_lag_3 (2 rows, 13 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

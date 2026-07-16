@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_biologics_drugname_mapping",
+  "source_file": "04_JIA_1st time_diagnosed_biologics.sas",
+  "source_blob_sha": "cd4a94878b5781ca59f2ce43f45233b2ae97ca85",
+  "source_commit": "7d4b28f2f9cc7c0d0e6ab8d598c6fdfbc5c721f9",
+  "notes": "Biologics ATC-code to drug-name mapping (Etanercept/Adalimumab/Tocilizumab/Abatacept) used to find each patient's first biologic prescription, plus the nodupkey-by-ID reduction to first fill. The original loops over temp. jia_opdto_drug_&ym. monthly libname extracts (Taiwan NHIRD outpatient drug claims joined to the JIA druglist); replaced with an 8-row inline claims sample (6 biologic rows across 4 patients + 2 non-biologic rows that should be excluded) so the ATC filter and IF/ELSE IF drug_name assignment run unmodified."
+}
