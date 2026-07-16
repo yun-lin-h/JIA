@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_biologics_switch_gap",
+  "source_file": "05_JIA_KM plot_duration.sas",
+  "source_blob_sha": "e25bde64e601c6f1c2f08ce6ed211351b827cf3f",
+  "source_commit": "7d4b28f2f9cc7c0d0e6ab8d598c6fdfbc5c721f9",
+  "notes": "Biologics switch/gap categorization ahead of duration analysis: lag()+retain accumulators flag a drug switch or a >60-day treatment gap per patient episode, then PROC FREQ (with the list/missprint table options) tabulates the resulting category. The original reads temp2. jia_inc_bio (a per-episode biologics extract built earlier in the pipeline from Taiwan NHIRD claims); replaced with 7 inline treatment episodes across 3 patients (one drug switch with a long gap, one same-drug long gap, one same-drug short gap that should be excluded) so the switch/gap detection and categorization logic run unmodified."
+}

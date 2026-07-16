@@ -1,0 +1,20 @@
+
+  Obs    drug_name    ID  ATC_CODE  FEE_YM
+-----  -----------  ----  --------  ------
+    1  Etanercept   P001  L04AB01   10103
+    2  Etanercept   P001  L04AB01   10108
+    3  Adalimumab   P002  L04AB04   10201
+    4  Tocilizumab  P003  L04AC07   10305
+    5  Tocilizumab  P003  L04AC07   10402
+    6  Abatacept    P004  L04AA24   10501
+
+                                                   The FREQ Procedure
+
+                                         Cumulative    Cumulative
+drug_name      Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+Abatacept              1     25.00            1        25.00
+Adalimumab             1     25.00            2        50.00
+Etanercept             1     25.00            3        75.00
+Tocilizumab            1     25.00            4       100.00
+

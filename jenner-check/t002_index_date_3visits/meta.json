@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_index_date_3visits",
+  "source_file": "01_JIA _flowchart.sas",
+  "source_blob_sha": "7bdd1c249ea7a1cde020a54bb415fc797d7fe6fc",
+  "source_commit": "7d4b28f2f9cc7c0d0e6ab8d598c6fdfbc5c721f9",
+  "notes": "Prevalent-cohort index-date rule: at least 3 outpatient JIA diagnoses within 365 days, derived via nodupkey dedup, lag2() over ID/BIRTH_YM, an interval window, and a PROC SQL self-join back to the full visit history. The original assembles ten years of temp. jia_opdte_100..109 from Taiwan NHIRD outpatient claims (opdte. H_nhi_opdte&ym._10); replaced with a 10-row inline claims sample (3 patients: one qualifying with 4 same-year visits, two that don't) so the lag2/interval/index-date logic runs unmodified against mock data."
+}

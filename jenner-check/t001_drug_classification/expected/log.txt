@@ -1,0 +1,147 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA druglist_1110930
+
+NOTE: Processing inline DATALINES (18 lines)
+
+NOTE: Read 18 rows from DATALINES.
+NOTE: Wrote druglist_1110930 (18 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA NSAID_jia
+
+
+NOTE: Read 18 rows from druglist_1110930.
+NOTE: Wrote NSAID_jia (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA NSAID_jia
+
+
+NOTE: Read 2 rows from NSAID_jia.
+NOTE: Wrote NSAID_jia (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA steroid_jia
+
+
+NOTE: Read 18 rows from druglist_1110930.
+NOTE: Wrote steroid_jia (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA csDMARD_jia
+
+
+NOTE: Read 18 rows from druglist_1110930.
+NOTE: Wrote csDMARD_jia (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA sulfasalazine
+
+
+NOTE: Read 10 rows from csDMARD_jia.
+NOTE: Wrote sulfasalazine (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA mtx
+
+
+NOTE: Read 10 rows from csDMARD_jia.
+NOTE: Wrote mtx (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA mmf
+
+
+NOTE: Read 10 rows from csDMARD_jia.
+NOTE: Wrote mmf (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA cyclosporine
+
+
+NOTE: Read 10 rows from csDMARD_jia.
+NOTE: Wrote cyclosporine (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA cyclosporine_po
+
+
+NOTE: Read 2 rows from cyclosporine.
+NOTE: Wrote cyclosporine_po (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hydroxychloroquine
+
+
+NOTE: Read 10 rows from csDMARD_jia.
+NOTE: Wrote hydroxychloroquine (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA azathioprine
+
+
+NOTE: Read 10 rows from csDMARD_jia.
+NOTE: Wrote azathioprine (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA azathioprine_po
+
+
+NOTE: Read 2 rows from azathioprine.
+NOTE: Wrote azathioprine_po (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA csDMARD_jia
+
+
+NOTE: Read 1 rows from sulfasalazine.
+NOTE: Read 2 rows from mtx.
+NOTE: Read 3 rows from mmf.
+NOTE: Read 4 rows from cyclosporine_po.
+NOTE: Read 5 rows from hydroxychloroquine.
+NOTE: Read 6 rows from azathioprine_po.
+NOTE: Wrote csDMARD_jia (6 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA biologics_jia
+
+
+NOTE: Read 18 rows from druglist_1110930.
+NOTE: Wrote biologics_jia (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA druglist_jia
+
+
+NOTE: Read 1 rows from NSAID_jia.
+NOTE: Read 3 rows from steroid_jia.
+NOTE: Read 9 rows from csDMARD_jia.
+NOTE: Read 13 rows from biologics_jia.
+NOTE: Wrote druglist_jia (13 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=druglist_jia
+
+NOTE: PROC PRINT completed: 13 observations printed, 2 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_atc_code.spec.json
+NOTE: PROC FREQ statement used.
+

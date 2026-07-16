@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_prevalence_population_freq",
+  "source_file": "02_JIA_prevalence_incidence_patient characteristics.sas",
+  "source_blob_sha": "34a4e7b64464fde842f57049495b2ee90c751168",
+  "source_commit": "7d4b28f2f9cc7c0d0e6ab8d598c6fdfbc5c721f9",
+  "notes": "Pediatric (<16) population-size step: a %do i=100 %to 108 macro loop filters nine years of enrollment extracts to enrol_age<16, concatenates them, then tabulates enrol_yr with PROC FREQ. The original reads temp. pop_first100..108 from Taiwan's national health insurance enrollment libname; replaced with nine small inline enrollment samples (one per ROC year, mixed pediatric/adult ages) covering the same 100-108 range so the age-filter macro and PROC FREQ tabulation run unmodified."
+}

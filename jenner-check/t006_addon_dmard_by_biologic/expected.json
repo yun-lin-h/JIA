@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-07-16T04:18:26+00:00",
+  "_captured_run_id": "r_df960945b1c74e0f9db81fe9705ab53a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote jia_inc_all_com_time_etan (2 rows",
+    "NOTE: Wrote jia_inc_all_com_time_abata (1 rows"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

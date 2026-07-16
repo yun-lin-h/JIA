@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_drug_classification",
+  "source_file": "00_JIA_drug list.sas",
+  "source_blob_sha": "5c48bb88cd351bfddea9d52a32742d16599d84a7",
+  "source_commit": "7d4b28f2f9cc7c0d0e6ab8d598c6fdfbc5c721f9",
+  "notes": "ATC-code drug classification (NSAID/steroid/csDMARD/biologics) for a JIA pharmacoepidemiology cohort. External libname drug.druglist_1110930 (Taiwan NHIRD claims) replaced with an 18-row inline druglist sample covering each ATC code branch (incl. an excluded topical-NSAID row and an excluded injectable row) so the classification/exclusion logic runs unmodified against mock data. Added PROC PRINT/PROC FREQ at the end to surface the classification result for the captured run."
+}

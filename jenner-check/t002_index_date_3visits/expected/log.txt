@@ -1,0 +1,76 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA jia_opdte_all
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote jia_opdte_all (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=jia_opdte_all
+
+NOTE: 1 duplicate observations were deleted.
+NOTE: Read 10 rows from jia_opdte_all.
+NOTE: Wrote jia_opdte_all (9 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=jia_opdte_all
+
+NOTE: Read 9 rows from jia_opdte_all.
+NOTE: Wrote jia_opdte_all (9 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA jia_opdte_all
+
+
+NOTE: Read 9 rows from jia_opdte_all.
+NOTE: Wrote jia_opdte_all (9 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA jia_opdte_all
+
+
+NOTE: Read 9 rows from jia_opdte_all.
+NOTE: Wrote jia_opdte_all (9 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA jia_opdte_all
+
+
+NOTE: Read 9 rows from jia_opdte_all.
+NOTE: Wrote jia_opdte_all (1 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA jia_opdte_all_index
+
+
+NOTE: Read 1 rows from jia_opdte_all.
+NOTE: Wrote jia_opdte_all_index (1 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=jia_opdte_all_index
+
+NOTE: Read 1 rows from jia_opdte_all_index.
+NOTE: Wrote jia_opdte_all_index_id (1 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=jia_opdte_all_index_id
+
+NOTE: Read 1 rows from jia_opdte_all_index_id.
+NOTE: Wrote jia_opdte_all_index_id (1 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+NOTE: Table jia_opdte_all_3times created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=jia_opdte_all_index_id
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables
+NOTE: PROC PRINT data=jia_opdte_all_3times
+
+NOTE: PROC PRINT completed: 1 observations printed, 10 variables
+

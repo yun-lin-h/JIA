@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_addon_dmard_by_biologic",
+  "source_file": "06_JIA_add on DMARD.sas",
+  "source_blob_sha": "ab04b6beb0e49c22a4800c0c7936819fb47e7b1b",
+  "source_commit": "7d4b28f2f9cc7c0d0e6ab8d598c6fdfbc5c721f9",
+  "notes": "Before/after-biologic-start DMARD add-on window (365-day cutoff from drug_start) plus the two %macro drug(...) callers that split the result by biologic and run PROC FREQ (list/missprint) on each. The original chains several PROC SQL joins across Taiwan NHIRD outpatient/inpatient claims to build jia_inc_opd_com_bio_d; replaced with a 5-row inline sample (one patient per biologic, mixed before/after intervals) so the interval/com_time derivation and both macro callers run unmodified. The second macro (originally also named 'drug', redefining the first) is renamed drug_freq here only to avoid a same-name macro collision in a standalone bundle; its body is unchanged."
+}

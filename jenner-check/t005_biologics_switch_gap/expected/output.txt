@@ -1,0 +1,19 @@
+                                                   The FREQ Procedure
+
+                                                  Cumulative    Cumulative
+cat                     Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------------
+more60_restart_other            1     50.00            1        50.00
+more60_restart_same             1     50.00            2       100.00
+
+  Obs  gap_add  switch_add    ID  BIRTH_YM    drug_name       start         end  lag_drug_name     lag_end  switch  gap  gap_no
+-----  -------  ----------  ----  --------  -----------  ----------  ----------  -------------  ----------  ------  ---  ------
+    1        0           0  P001  200501    Etanercept   2013-01-10  2013-06-10                          .       0    .       0
+    2        0           0  P001  200501    Etanercept   2013-06-15  2013-12-15  Etanercept     2013-06-10       0    5       0
+    3        1           1  P001  200501    Adalimumab   2014-06-01  2014-12-01  Etanercept     2013-12-15       1  168       1
+    4        0           0  P002  200812    Tocilizumab  2013-02-01  2013-08-01                          .       0    .       0
+    5        0           0  P002  200812    Tocilizumab  2013-08-05  2014-02-05  Tocilizumab    2013-08-01       0    4       0
+    6        0           0  P003  201001    Abatacept    2014-03-01  2014-09-01                          .       0    .       0
+    7        1           0  P003  201001    Abatacept    2015-03-01  2015-09-01  Abatacept      2014-09-01       0  181       1
+
+
